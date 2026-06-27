@@ -1,0 +1,17 @@
+D:\CyberSoft\BTVN\Buoi13-OOP-BT\buoi13\bin\Debug\net10.0\buoi13.exe
+D:\CyberSoft\BTVN\Buoi13-OOP-BT\buoi13\bin\Debug\net10.0\buoi13.deps.json
+D:\CyberSoft\BTVN\Buoi13-OOP-BT\buoi13\bin\Debug\net10.0\buoi13.runtimeconfig.json
+D:\CyberSoft\BTVN\Buoi13-OOP-BT\buoi13\bin\Debug\net10.0\buoi13.dll
+D:\CyberSoft\BTVN\Buoi13-OOP-BT\buoi13\bin\Debug\net10.0\buoi13.pdb
+D:\CyberSoft\BTVN\Buoi13-OOP-BT\buoi13\obj\Debug\net10.0\buoi13.GeneratedMSBuildEditorConfig.editorconfig
+D:\CyberSoft\BTVN\Buoi13-OOP-BT\buoi13\obj\Debug\net10.0\buoi13.AssemblyInfoInputs.cache
+D:\CyberSoft\BTVN\Buoi13-OOP-BT\buoi13\obj\Debug\net10.0\buoi13.AssemblyInfo.cs
+D:\CyberSoft\BTVN\Buoi13-OOP-BT\buoi13\obj\Debug\net10.0\buoi13.csproj.CoreCompileInputs.cache
+D:\CyberSoft\BTVN\Buoi13-OOP-BT\buoi13\obj\Debug\net10.0\buoi13.dll
+D:\CyberSoft\BTVN\Buoi13-OOP-BT\buoi13\obj\Debug\net10.0\refint\buoi13.dll
+D:\CyberSoft\BTVN\Buoi13-OOP-BT\buoi13\obj\Debug\net10.0\buoi13.pdb
+D:\CyberSoft\BTVN\Buoi13-OOP-BT\buoi13\obj\Debug\net10.0\buoi13.genruntimeconfig.cache
+D:\CyberSoft\BTVN\Buoi13-OOP-BT\buoi13\obj\Debug\net10.0\ref\buoi13.dll
+D:\CyberSoft\BTVN\Buoi13-OOP-BT\buoi13\bin\Debug\net10.0\Newtonsoft.Json.dll
+D:\CyberSoft\BTVN\Buoi13-OOP-BT\buoi13\obj\Debug\net10.0\buoi13.csproj.AssemblyReference.cache
+D:\CyberSoft\BTVN\Buoi13-OOP-BT\buoi13\obj\Debug\net10.0\buoi13.csproj.Up2Date

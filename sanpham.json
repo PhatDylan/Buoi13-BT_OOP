@@ -1,0 +1,33 @@
+{
+  "$type": "System.Collections.Generic.List`1[[SanPham, buoi13]], System.Private.CoreLib",
+  "$values": [
+    {
+      "$type": "DienTu, buoi13",
+      "ThueBaoHanh": 20.0,
+      "MaSanPham": "DT001",
+      "TenSanPham": "Latop",
+      "GiaGoc": 2000.0
+    },
+    {
+      "$type": "ThoiTrang, buoi13",
+      "GiamGia": 20.0,
+      "MaSanPham": "TT001",
+      "TenSanPham": "Vay di choi",
+      "GiaGoc": 5000.0
+    },
+    {
+      "$type": "ThucPham, buoi13",
+      "PhiVanChuyen": 12.0,
+      "MaSanPham": "TP001",
+      "TenSanPham": "Ca chua",
+      "GiaGoc": 1000.0
+    },
+    {
+      "$type": "DienTu, buoi13",
+      "ThueBaoHanh": 10.0,
+      "MaSanPham": "DT002",
+      "TenSanPham": "Macbook",
+      "GiaGoc": 121.0
+    }
+  ]
+}
